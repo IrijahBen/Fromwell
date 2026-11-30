@@ -1,5 +1,0 @@
-1:"$Sreact.fragment"
-2:I[39756,["/_next/static/chunks/0dbhjjzl8qfwv.js"],"default"]
-3:I[37457,["/_next/static/chunks/0dbhjjzl8qfwv.js"],"default"]
-:HL["/_next/static/chunks/0sj8pb80eiv~-.css","style"]
-0:{"rsc":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0sj8pb80eiv~-.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/0dbhjjzl8qfwv.js","async":true}]],["$","html",null,{"lang":"en","children":["$","body",null,{"children":[["$","a",null,{"className":"skip-link","href":"#main-content","children":"Skip to content"}],["$","div",null,{"id":"main-content","children":["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}],"notFound":[["$","main",null,{"className":"adm-login","children":["$","div",null,{"className":"adm-card","children":[["$","h1",null,{"children":"Page not found"}],["$","p",null,{"className":"adm-muted","children":"That page doesn’t exist."}],["$","a",null,{"className":"btn","href":"/","children":"Back to home"}]]}]}],[]]}]}]]}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"E93ponZRj12OWf_4w3fNr"}

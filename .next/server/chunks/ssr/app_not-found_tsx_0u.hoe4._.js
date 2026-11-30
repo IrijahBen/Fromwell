@@ -1,3 +1,0 @@
-module.exports=[66188,a=>{"use strict";var b=a.i(7997);a.s(["default",0,function(){return(0,b.jsx)("main",{className:"adm-login",children:(0,b.jsxs)("div",{className:"adm-card",children:[(0,b.jsx)("h1",{children:"Page not found"}),(0,b.jsx)("p",{className:"adm-muted",children:"That page doesn’t exist."}),(0,b.jsx)("a",{className:"btn",href:"/",children:"Back to home"})]})})}])},2894,a=>{a.n(a.i(66188))}];
-
-//# sourceMappingURL=app_not-found_tsx_0u.hoe4._.js.map

@@ -1,0 +1,14 @@
+{
+  "/_global-error/page": "/_global-error",
+  "/_not-found/page": "/_not-found",
+  "/admin/[id]/edit/page": "/admin/[id]/edit",
+  "/admin/login/page": "/admin/login",
+  "/admin/new/page": "/admin/new",
+  "/admin/page": "/admin",
+  "/admin/testimonials/[id]/edit/page": "/admin/testimonials/[id]/edit",
+  "/admin/testimonials/new/page": "/admin/testimonials/new",
+  "/admin/testimonials/page": "/admin/testimonials",
+  "/books/page": "/books",
+  "/page": "/",
+  "/uploads/[file]/route": "/uploads/[file]"
+}

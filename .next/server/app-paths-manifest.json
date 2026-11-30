@@ -1,0 +1,14 @@
+{
+  "/_global-error/page": "app/_global-error/page.js",
+  "/_not-found/page": "app/_not-found/page.js",
+  "/admin/[id]/edit/page": "app/admin/[id]/edit/page.js",
+  "/admin/login/page": "app/admin/login/page.js",
+  "/admin/new/page": "app/admin/new/page.js",
+  "/admin/page": "app/admin/page.js",
+  "/admin/testimonials/[id]/edit/page": "app/admin/testimonials/[id]/edit/page.js",
+  "/admin/testimonials/new/page": "app/admin/testimonials/new/page.js",
+  "/admin/testimonials/page": "app/admin/testimonials/page.js",
+  "/books/page": "app/books/page.js",
+  "/page": "app/page.js",
+  "/uploads/[file]/route": "app/uploads/[file]/route.js"
+}

@@ -1,0 +1,13 @@
+var R=require("../../chunks/ssr/[turbopack]_runtime.js")("server/app/books/page.js")
+R.c("server/chunks/ssr/[root-of-the-server]__0-wztac._.js")
+R.c("server/chunks/ssr/node_modules_next_dist_esm_build_templates_app-page_0629p29.js")
+R.c("server/chunks/ssr/[root-of-the-server]__0pgf6t2._.js")
+R.c("server/chunks/ssr/[root-of-the-server]__05h0t7p._.js")
+R.c("server/chunks/ssr/app_layout_tsx_13yf0ls._.js")
+R.c("server/chunks/ssr/app_not-found_tsx_0u.hoe4._.js")
+R.c("server/chunks/ssr/node_modules_next_dist_client_components_0ee1czk._.js")
+R.c("server/chunks/ssr/node_modules_next_dist_client_components_builtin_unauthorized_0cjv-23.js")
+R.c("server/chunks/ssr/node_modules_next_dist_client_components_builtin_global-error_0lgvd_..js")
+R.c("server/chunks/ssr/_next-internal_server_app_books_page_actions_0fc7feh.js")
+R.m(37511)
+module.exports=R.m(37511).exports
